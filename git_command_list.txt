@@ -1,0 +1,14 @@
+S0:个人信息配置：用户名+邮箱  $ git config --global user.email "tianmuaaa@126.com" +++  $ git config --global user.name "Tian Mu"
+
+S1:进入要管理的目录
+
+S2:git init :初始化，即让git帮助我们管理当前文件夹
+
+S3:git status :检测当前目录下文件的状态
+
+S4: 三种状态
+       红色：修改过的文件 or 新增的文件      件执行git add 文件名 or git add .    --->变成绿色
+       绿色：git已经管理起来了---> git commit -m '描述信息'-->生成新版本
+     
+S5：git log ：查看版本记录
+       
