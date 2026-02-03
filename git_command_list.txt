@@ -1,3 +1,5 @@
+一. 基本命令
+
 S0:个人信息配置：用户名+邮箱  $ git config --global user.email "tianmuaaa@126.com" +++  $ git config --global user.name "Tian Mu"
 
 S1:进入要管理的目录
@@ -11,4 +13,11 @@ S4: 三种状态
        绿色：git已经管理起来了---> git commit -m '描述信息'-->生成新版本
      
 S5：git log ：查看版本记录
+
+
+二. git 三个区域
+      工作区 暂存区 版本库
+
+三. 
+
        
